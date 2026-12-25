@@ -1,0 +1,12 @@
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # The finished pages are plain files, so Netlify's Next.js runtime has nothing to do.
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+# Only the real site may be found by search engines. Test builds stay hidden.
+[context.production.environment]
+  SITE_URL = "https://yuv1.com"
