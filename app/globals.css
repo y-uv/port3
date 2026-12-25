@@ -19,7 +19,7 @@ main { min-height: 100svh; display: grid; grid-template-columns: repeat(4, minma
 h1 { grid-area: 1 / 1 / auto / -1; }
 .now { grid-area: 3 / 1 / auto / 4; }
 .before { grid-area: 5 / 2 / auto / -1; margin-top: calc(var(--line) * 6); }
-.studied { grid-area: 6 / 2 / auto / -1; margin-top: var(--line); }
+.studied { grid-area: 6 / 2 / auto / -1; margin-top: var(--line); max-width: 18em; }
 .music { grid-area: 7 / 2 / auto / -1; margin-top: var(--line); }
 .links { grid-area: 8 / 1 / auto / -1; margin-top: calc(var(--line) * 4); display: flex; gap: 1.4em; }
 .links a { padding-block: 12px; margin-block: -12px; }
@@ -27,7 +27,7 @@ h1 { grid-area: 1 / 1 / auto / -1; }
 @media (min-width: 760px) {
   main { grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto minmax(calc(var(--line) * 6), 1fr) auto auto auto; padding-block: max(var(--edge), calc(var(--line) * 1.5)); }
   h1 { grid-area: 1 / 1 / auto / 7; }
-  .now, .before, .studied, .music { grid-column: 8 / 13; max-width: 25em; }
+  .now, .before, .studied, .music { grid-column: 8 / 13; } .now, .before, .music { max-width: 25em; }
   .now { grid-row: 1; } .before { grid-row: 3; margin: 0; } .studied { grid-row: 4; } .music { grid-row: 5; }
   .links { grid-area: 5 / 1 / auto / 7; margin: 0; align-self: end; }
 }
